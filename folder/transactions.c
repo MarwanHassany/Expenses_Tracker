@@ -1,8 +1,19 @@
 #include <stdio.h>
-
+#include "tracker.h"
 // amount, type, category, day, month, year
+int row_count(){
+    LoadTrans();
+    int count = 0;
+    for (int i = 0; i < 100; i++)
+    {
+        if (ar_transactions[i].year == 0)
+            break;
+        count++;
+    }
+    return count;
+}
 
-void Save_trans(int amount1,int type1,int category1,int day1,int month1,int year1){
+int Save_trans(int amount1,int type1,int category1,int day1,int month1,int year1){
     FILE *file = fopen("test_transactions.txt", "a");
     // Add a new line of data to the end of the file
     fprintf(file,"%d ", amount1);
@@ -17,5 +28,5 @@ void Save_trans(int amount1,int type1,int category1,int day1,int month1,int year
     printf("Data added successfully.\n");
 }
 void delete_trans(){
-    
+
 }
