@@ -15,7 +15,7 @@ void Save_trans(int amount1,int type1,int category1,int day1,int month1,int year
     // Always close the file when finished
     fclose(file);
     printf("Data added successfully.\n");
-
-
-
+}
+void delete_trans(){
+    
 }
