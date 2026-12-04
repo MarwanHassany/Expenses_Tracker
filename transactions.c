@@ -19,7 +19,3 @@ void Save_trans(ar_transactions[COUNT_TRANSACTION].amount){
     COUNT_TRANSACTION++;
 
 }
-
-int main(){
-
-}
