@@ -14,3 +14,5 @@ struct transaction ar_transactions[100];
 
 void LoadTrans();
 int Total_income_expense();
+
+void Save_trans();

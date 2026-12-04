@@ -3,6 +3,7 @@
 // amount, type, category, day, month, year
 
 void Save_trans(int amount1,int type1,int category1,int day1,int month1,int year1){
+    FILE *file = fopen("test_transactions.txt", "a");
     // Add a new line of data to the end of the file
     fprintf(file,"%d ", amount1);
     fprintf(file,"%d ", type1);
