@@ -1,5 +1,5 @@
 int MAX_TRANSACTIONS = 100; 
-int COUNT_TRANSACTION = 10; 
+
 
 
 struct transaction{ // Structure of data
