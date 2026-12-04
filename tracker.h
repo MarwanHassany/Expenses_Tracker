@@ -1,7 +1,7 @@
-extern int MAX_TRANSACTIONS = 100;
-extern int COUNT_TRANSACTION = 0;
+int MAX_TRANSACTIONS = 100; 
+int COUNT_TRANSACTION = 24; 
 
-struct transaction{
+struct transaction{ // Structure of data
 int amount;
 int type;
 int category;
@@ -13,3 +13,4 @@ int year;
 struct transaction ar_transactions[100];
 
 void LoadTrans();
+int Total_income_expense();
